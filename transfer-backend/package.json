@@ -1,0 +1,23 @@
+{
+  "name": "transfer-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Transfer file sharing backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mssql": "11.0.1",
+    "multer": "1.4.5-lts.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^6.10.1",
+    "uuid": "^9.0.1"
+  }
+}

@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+**/.env
+
+# Build output
+dist/
+**/dist/
+
+# Runtime/generated data
+uploads/
+**/uploads/
+
+# Preserve old nested git metadata without uploading it
+transfer-backend/.git.backup/
+transfer-frontend/.git.backup/
+
+# OS/editor files
+.DS_Store
+Thumbs.db

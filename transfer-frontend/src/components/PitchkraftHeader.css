@@ -1,0 +1,231 @@
+.pitchkraft-header {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: 12px 20px 0;
+}
+
+.pitchkraft-header__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(19, 125, 34, 0.14);
+  border-radius: 999px;
+  box-shadow: 0 14px 34px rgba(17, 61, 20, 0.12);
+  backdrop-filter: blur(12px);
+}
+
+.pitchkraft-header__logo {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.pitchkraft-header__logo img {
+  display: block;
+  width: auto;
+  height: 88px;
+}
+
+.pitchkraft-header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 4px;
+}
+
+.pitchkraft-header__nav a,
+.pitchkraft-header__mobile a {
+  color: #111111;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 10px 12px;
+  border-radius: 999px;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
+}
+
+.pitchkraft-header__nav a:hover,
+.pitchkraft-header__mobile a:hover {
+  color: #078b07;
+  background: rgba(6, 137, 6, 0.08);
+  transform: translateY(-1px);
+}
+
+.pitchkraft-header__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-shrink: 0;
+  padding: 11px 18px;
+  background: linear-gradient(135deg, #0ba20d, #078b07);
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 1.0rem;
+  font-weight: 700;
+  box-shadow: 0 10px 22px rgba(8, 139, 7, 0.18);
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    filter 180ms ease;
+}
+
+.pitchkraft-header__cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(8, 139, 7, 0.22);
+  filter: saturate(1.04);
+}
+
+.pitchkraft-header__cta svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.pitchkraft-header__toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 999px;
+  background: #f0f5ef;
+  color: #243124;
+  cursor: pointer;
+}
+
+.pitchkraft-header__hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 20px;
+}
+
+.pitchkraft-header__hamburger span {
+  display: block;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  transition:
+    transform 180ms ease,
+    opacity 180ms ease,
+    width 180ms ease;
+}
+
+.pitchkraft-header__hamburger span:last-child {
+  width: 13px;
+}
+
+.pitchkraft-header__close {
+  display: none;
+  position: relative;
+  width: 18px;
+  height: 18px;
+}
+
+.pitchkraft-header__close::before,
+.pitchkraft-header__close::after {
+  content: "";
+  position: absolute;
+  inset: 8px 0 auto;
+  height: 2px;
+  background: currentColor;
+  border-radius: 999px;
+}
+
+.pitchkraft-header__close::before {
+  transform: rotate(45deg);
+}
+
+.pitchkraft-header__close::after {
+  transform: rotate(-45deg);
+}
+
+.pitchkraft-header__toggle.is-open .pitchkraft-header__hamburger {
+  display: none;
+}
+
+.pitchkraft-header__toggle.is-open .pitchkraft-header__close {
+  display: block;
+}
+
+.pitchkraft-header__mobile {
+  display: none;
+  margin-top: 12px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(19, 125, 34, 0.12);
+  border-radius: 28px;
+  box-shadow: 0 18px 42px rgba(17, 61, 20, 0.12);
+}
+
+.pitchkraft-header__mobile.is-open {
+  display: grid;
+  gap: 6px;
+}
+
+.pitchkraft-header__mobile .pitchkraft-header__cta {
+  margin-top: 6px;
+}
+
+@media (max-width: 1080px) {
+  .pitchkraft-header__nav a {
+    padding-inline: 11px;
+    font-size: 0.74rem;
+  }
+
+  .pitchkraft-header__cta {
+    padding-inline: 16px;
+  }
+}
+
+@media (max-width: 920px) {
+  .pitchkraft-header {
+    padding-top: 14px;
+  }
+
+  .pitchkraft-header__bar {
+    padding: 8px 10px 8px 12px;
+  }
+
+  .pitchkraft-header__logo img {
+    height: 36px;
+  }
+
+  .pitchkraft-header__nav,
+  .pitchkraft-header__cta--desktop {
+    display: none;
+  }
+
+  .pitchkraft-header__toggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 560px) {
+  .pitchkraft-header {
+    padding-inline: 12px;
+  }
+
+  .pitchkraft-header__bar {
+    border-radius: 30px;
+  }
+
+  .pitchkraft-header__logo img {
+    height: 34px;
+  }
+
+  .pitchkraft-header__mobile {
+    border-radius: 24px;
+  }
+}

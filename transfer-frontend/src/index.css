@@ -1,0 +1,33 @@
+:root {
+  font-family: Avenir Next, Nunito, Segoe UI, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1a1f1b;
+  background: #f7f7f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
